@@ -19,6 +19,9 @@ assert len(ENTRY) <= 199, len(ENTRY)
 assert "\n" not in ENTRY  # one line only
 assert ENTRY.startswith("★★☆☆☆")
 assert "2:13 a.m." in ENTRY and ENTRY.endswith("co-signer.")
+# Revision after running it: rating, third-pack detail and the refusal
+# all survive; the co-signer turn stays as the last words.
+assert "unwashed mug" in ENTRY
 
 out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
 out.mkdir(parents=True, exist_ok=True)
